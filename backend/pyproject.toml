@@ -1,0 +1,19 @@
+[project]
+name = "ai-cooking-assistant-backend"
+version = "0.1.0"
+description = "FastAPI backend for the AI cooking assistant"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.30,<1",
+  "pydantic-settings>=2.6,<3",
+  "langgraph>=1.0,<2",
+  "langchain-core>=1.0,<2",
+  "langchain-google-genai>=4.0,<5",
+  "langchain-tavily>=0.2,<1",
+  "python-multipart>=0.0.20,<1",
+  "edge-tts>=7.2,<8",
+]
+
+[tool.uv]
+package = false
