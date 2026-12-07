@@ -4,3 +4,4 @@ backend/.uv-cache/
 backend/data/*.sqlite3
 frontend/node_modules/
 frontend/dist/
+ai_cooking_assistant_project_spec.md
